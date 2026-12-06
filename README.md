@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/andersen-labs/.github/main/profile/assets/repos/usb-intune-inscripcion.svg" width="100%" alt="usb-intune-inscripcion"></p>
+
 <div align="center">
 
 # USB Intune Inscripción
